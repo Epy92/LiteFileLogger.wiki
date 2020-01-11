@@ -50,7 +50,7 @@ This logger also provides a method to write multiple messages at a time (and mor
             {
                 string[] multipleMessages = new string[] { "Message 1", "Message 2", "Message 3" };
                 FileLogger.LogMultiple(LogMessageType.Info, multipleMessages);
-                Console.ReadKey();
+                //do work
             }
             catch (Exception ex)
             {
