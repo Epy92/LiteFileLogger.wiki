@@ -14,7 +14,7 @@ public class WriteLogMessages
             try
             {
                 FileLogger.Log(LogMessageType.Info, "This is an info message!");
-                System.Console.ReadKey();
+                //do work
             }
             catch (Exception ex)
             {
