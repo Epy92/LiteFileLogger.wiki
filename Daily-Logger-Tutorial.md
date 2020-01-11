@@ -5,9 +5,9 @@ LiteFileLogger can be setup with the following steps:
 1. Install NuGet package by running the command: Install-Package LiteFileLogger -Version 1.0.0
 2. Write Log messages:
 
-`namespace LiteFileLogger
-{
-    public class WriteLogMessages
+```csharp
+
+public class WriteLogMessages
     {
         private IFileLogger FileLogger = SingleFileLogger.Instance;
 
@@ -23,7 +23,7 @@ LiteFileLogger can be setup with the following steps:
             }
         }
     }
-}`
+```
 
 The Logger can write messages with different LogMessageType:
 * Info
