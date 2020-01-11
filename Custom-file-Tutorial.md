@@ -17,7 +17,7 @@ Custom file logger can be set up with the following steps:
             try
             {
                 FileLogger.Log(LogMessageType.Info, "This is an info message!");
-                System.Console.ReadKey();
+                //do work
             }
             catch (Exception ex)
             {
